@@ -1,0 +1,187 @@
+/* Общие стили для всего документа */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Стили для хедера */
+header {
+    background-color: #333; /* Темно-серый фон */
+    color: #fff; /* Белый цвет текста */
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header h1 span {
+    display: block;
+    font-size: 0.6em;
+    color: #ccc;
+}
+/* Стили для навигации */
+nav ul {
+    list-style: none; /* Убираем маркеры списка */
+    padding: 0;
+    margin: 15px 0 0;
+    display: flex; /* Делаем элементы списка в одну строку */
+    justify-content: center;
+    gap: 20px; /* Расстояние между ссылками */
+}
+
+nav li {
+    display: inline-block; /* Также можно использовать для размещения в строку */
+}
+
+nav a {
+    text-decoration: none; /* Убираем подчеркивание ссылок */
+    color: #fff; /* Белый цвет текста */
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease; /* Плавный переход при наведении */
+}
+
+nav a:hover {
+    background-color: #555; /* Изменение фона при наведении */
+}
+
+/* Стили для основной части контента */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #fff;
+    padding: 40px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+/* Стили для секции "Обо мне" */
+#about p {
+    text-align: justify;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1em;
+}
+
+/* Стили для списка проектов */
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Адаптивная сетка */
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.project-card {
+    background-color: #fff; /* Белый фон карточки */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.project-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+.project-card .tech {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+/* Стили для секции "Контакты" */
+#contacts {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f9f9f9;
+}
+
+#contacts h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#contacts p {
+    font-size: 1.1em;
+    color: #555;
+}
+
+#contacts a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contacts a:hover {
+    text-decoration: underline;
+}
+
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    margin-top: 30px;
+}
+/* style.css */
+
+
+
+#corner-photo {
+    position: fixed; 
+    bottom: 20px;    
+    right: 20px;    
+    width: 70px;   
+    height: 70px;    
+    border-radius: 50%; 
+    object-fit: cover; 
+    border: 3px solid #007bff; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    z-index: 1000;   
+}
